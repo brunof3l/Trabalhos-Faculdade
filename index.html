@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Finanças Pessoais</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>Controle de Finanças</h1>
+
+    <div class="botoes">
+      <button id="btnReceita">+ Receita</button>
+      <button id="btnDespesa">- Despesa</button>
+      <button id="btnSaldo">Saldo</button>
+    </div>
+
+    <div class="botoes remover">
+      <button id="btnRemoverReceita">Remover Última Receita</button>
+      <button id="btnRemoverDespesa">Remover Última Despesa</button>
+    </div>
+
+    <div id="historico" class="card">
+      <h3>Histórico</h3>
+      <ul id="lista"></ul>
+      <p class="saldo" id="saldo"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
